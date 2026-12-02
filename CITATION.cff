@@ -2,13 +2,14 @@ cff-version: 1.2.0
 message: "If you use this software or indicator framework, please cite it as below."
 title: "Judiciary & National Prosperity Data Initiative (JNPDI) — Indonesia"
 version: 1.0.0
-date-released: 2026-11-23
+date-released: "2026-11-23"
 license: MIT
 repository-code: "https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity"
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
+  - family-names: Mustafa
+    given-names: Cecep
     orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 keywords:
   - judicial-data
   - indonesia
@@ -18,3 +19,22 @@ keywords:
   - national-development
   - open-data
   - data-science
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/dsv/22656613"
+    description: "Kaggle dataset: JNPDI Judicial Integrity (Synthetic)"
+  - type: doi
+    value: "10.34740/kaggle/dsv/22656604"
+    description: "Kaggle dataset: JNPDI Digital Judiciary (Synthetic)"
+  - type: doi
+    value: "10.34740/kaggle/dsv/22656573"
+    description: "Kaggle dataset: JNPDI Judicial Performance (Synthetic)"
+  - type: doi
+    value: "10.34740/kaggle/dsv/22656584"
+    description: "Kaggle dataset: JNPDI Access to Justice (Synthetic)"
+  - type: doi
+    value: "10.34740/kaggle/dsv/22656594"
+    description: "Kaggle dataset: JNPDI Economic Justice (Synthetic)"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/indonesia-judiciary-national-prosperity"
+    description: "GitHub repository"
